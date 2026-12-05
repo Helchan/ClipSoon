@@ -1,6 +1,10 @@
-#!/bin/zsh
+#!/usr/bin/env bash
+# 构建 macOS .app / .dmg（产物位于 src-tauri/target/release/bundle）。
 set -euo pipefail
+cd "$(dirname "$0")"
 
-PROJECT_DIR="${0:A:h}"
-echo "正在构建 macOS ClipSoon.app..."
-exec "${PROJECT_DIR}/scripts/build_macos.command"
+if [ ! -d node_modules ]; then
+  npm install
+fi
+
+npm run build

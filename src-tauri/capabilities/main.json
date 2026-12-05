@@ -1,0 +1,31 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "main",
+  "description": "ClipSoon 主面板、设置与图片查看器",
+  "windows": [
+    "panel",
+    "settings",
+    "viewer"
+  ],
+  "permissions": [
+    "core:default",
+    "core:window:allow-start-dragging",
+    "core:window:allow-hide",
+    "core:window:allow-show",
+    "core:window:allow-set-focus",
+    "core:window:allow-set-position",
+    "core:window:allow-set-size",
+    "core:window:allow-set-always-on-top",
+    "core:window:allow-close",
+    "core:window:allow-current-monitor",
+    "core:window:allow-scale-factor",
+    "core:window:allow-inner-size",
+    "core:window:allow-outer-position",
+    "core:window:allow-is-visible",
+    "core:window:allow-set-title",
+    "core:webview:allow-set-webview-focus",
+    "core:webview:allow-internal-toggle-devtools",
+    "core:event:allow-listen",
+    "core:event:allow-emit"
+  ]
+}

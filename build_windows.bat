@@ -1,9 +1,8 @@
 @echo off
+rem 构建 Windows 安装包（产物位于 src-tauri\target\release\bundle）。
 setlocal
-
-echo 正在构建 Windows ClipSoon.exe...
-call "%~dp0scripts\build_windows.bat" %*
-set "EXIT_CODE=%ERRORLEVEL%"
-
-if not "%EXIT_CODE%"=="0" pause
-exit /b %EXIT_CODE%
+cd /d "%~dp0"
+if not exist node_modules (
+  call npm install || exit /b 1
+)
+call npm run build

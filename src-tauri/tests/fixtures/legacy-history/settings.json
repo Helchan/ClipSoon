@@ -1,0 +1,21 @@
+{
+  "hotkey": "combo:ctrl+shift+space",
+  "double_tap_interval_ms": 420,
+  "max_history_items": 800,
+  "retention_days": 30,
+  "paste_delay_ms": 240,
+  "image_batch_interval_ms": 150,
+  "paste_after_selection": true,
+  "hide_on_deactivate": true,
+  "capture_enabled": true,
+  "remember_selection": true,
+  "selection_memory_seconds": 3,
+  "launch_at_login": false,
+  "panel_x": null,
+  "panel_y": null,
+  "theme": "dark",
+  "plain_text_compat_enabled": true,
+  "plain_text_target_apps": [
+    "C:\\Tools\\wecom.exe"
+  ]
+}

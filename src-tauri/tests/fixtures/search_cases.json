@@ -1,0 +1,2531 @@
+{
+ "cases": [
+  {
+   "query": "hello",
+   "content": "hello",
+   "score": 1000000.0
+  },
+  {
+   "query": "HELLO",
+   "content": "hello",
+   "score": 1000000.0
+  },
+  {
+   "query": "clip",
+   "content": "clipboard",
+   "score": 7222.222222222223
+  },
+  {
+   "query": "clip",
+   "content": "clip board",
+   "score": 7000.0
+  },
+  {
+   "query": "clip",
+   "content": "clip board and a lot more text",
+   "score": 5666.666666666667
+  },
+  {
+   "query": "bard",
+   "content": "bxxaxxrxxd",
+   "score": 2600.0
+  },
+  {
+   "query": "bard",
+   "content": "bard text",
+   "score": 7222.222222222223
+  },
+  {
+   "query": "boz",
+   "content": "clipbxxoardx",
+   "score": null
+  },
+  {
+   "query": "",
+   "content": "anything",
+   "score": null
+  },
+  {
+   "query": "a",
+   "content": "",
+   "score": null
+  },
+  {
+   "query": "xyz",
+   "content": "clipboard",
+   "score": null
+  },
+  {
+   "query": "中文",
+   "content": "中文测试",
+   "score": 7500.0
+  },
+  {
+   "query": "测试",
+   "content": "中文测试",
+   "score": 7500.0
+  },
+  {
+   "query": "ｈｅｌｌｏ",
+   "content": "hello",
+   "score": 1000000.0
+  },
+  {
+   "query": "straße",
+   "content": "STRASSE",
+   "score": 1000000.0
+  },
+  {
+   "query": "ÇA",
+   "content": "ça va",
+   "score": 7000.0
+  },
+  {
+   "query": "é",
+   "content": "é",
+   "score": 1000000.0
+  },
+  {
+   "query": "b测",
+   "content": "试",
+   "score": null
+  },
+  {
+   "query": "z ",
+   "content": "z ßac",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "bAé😀a",
+   "content": "ＢＢcß试éa",
+   "score": null
+  },
+  {
+   "query": "b",
+   "content": "Ａｋ测b",
+   "score": 6250.0
+  },
+  {
+   "query": "é \t",
+   "content": "ß\nC\taé \t",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "\tİc",
+   "content": "AéébaＢz",
+   "score": null
+  },
+  {
+   "query": "B中\t",
+   "content": "测BBBaİbB中\ty ",
+   "score": 6153.846153846154
+  },
+  {
+   "query": "A ",
+   "content": "z试 😀A Cİ",
+   "score": 6111.111111111111
+  },
+  {
+   "query": "ｋ😀",
+   "content": "az文ßAßAＢbｋ😀",
+   "score": 5769.2307692307695
+  },
+  {
+   "query": "a文",
+   "content": "Ca文",
+   "score": 8333.333333333332
+  },
+  {
+   "query": "试Ａ",
+   "content": "z ß中éİ试CİzyBİ",
+   "score": null
+  },
+  {
+   "query": "ｋbｋBß",
+   "content": "xyｋbｋBß",
+   "score": 8750.0
+  },
+  {
+   "query": "中BC\tCC",
+   "content": "İ😀\t\t中BC\tCCé",
+   "score": 7500.0
+  },
+  {
+   "query": "byy😀",
+   "content": "试\tyabyy😀中😀z",
+   "score": 6818.181818181818
+  },
+  {
+   "query": "😀é测z",
+   "content": "文试é",
+   "score": null
+  },
+  {
+   "query": "é",
+   "content": "é",
+   "score": 1000000.0
+  },
+  {
+   "query": "😀",
+   "content": "😀",
+   "score": 1000000.0
+  },
+  {
+   "query": "😀Ax",
+   "content": "ß试\ty😀a测é",
+   "score": null
+  },
+  {
+   "query": "zｋ😀y",
+   "content": "A ＢaA",
+   "score": null
+  },
+  {
+   "query": "测İéb \n测",
+   "content": "A测测İéb \n测\n",
+   "score": 8636.363636363636
+  },
+  {
+   "query": "bｋacbx",
+   "content": "ｋ\n",
+   "score": null
+  },
+  {
+   "query": "\néx",
+   "content": "\néxßＢ",
+   "score": 7500.0
+  },
+  {
+   "query": "a",
+   "content": "中中中",
+   "score": null
+  },
+  {
+   "query": "A",
+   "content": "Ａ试中éｋ测文 ｋß文éAＡ",
+   "score": 5333.333333333334
+  },
+  {
+   "query": "Ｂ",
+   "content": "ＡycccA试İ",
+   "score": null
+  },
+  {
+   "query": "Ａxéé😀",
+   "content": "xx文z😀",
+   "score": null
+  },
+  {
+   "query": "测B",
+   "content": "测B😀\t",
+   "score": 7500.0
+  },
+  {
+   "query": "zC ",
+   "content": "c",
+   "score": null
+  },
+  {
+   "query": "ß",
+   "content": "\té文Ｂ中C\nx\t",
+   "score": null
+  },
+  {
+   "query": "ｋ",
+   "content": "😀CA😀ｋ中İB",
+   "score": 5555.555555555556
+  },
+  {
+   "query": "́x",
+   "content": "中文b测试éx",
+   "score": null
+  },
+  {
+   "query": "zyＡ",
+   "content": "x中İＢ\nｋBzA文",
+   "score": null
+  },
+  {
+   "query": " a",
+   "content": "BＡy文ßzＢ😀CＢßa",
+   "score": null
+  },
+  {
+   "query": "试",
+   "content": "试ｋ😀a İzｋ文\n试zB",
+   "score": 5357.142857142857
+  },
+  {
+   "query": "ＡC",
+   "content": "😀yzİ😀Ba测é 中é文",
+   "score": null
+  },
+  {
+   "query": "测zaab",
+   "content": "yB",
+   "score": null
+  },
+  {
+   "query": "\tbC",
+   "content": "İｋ\tB\tbC ",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "B",
+   "content": "😀文B",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "ｋx文z测",
+   "content": "Ａ",
+   "score": null
+  },
+  {
+   "query": "B",
+   "content": "ßB",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "é\n中Ｂ",
+   "content": "xCßｋİBz\tİA y\n",
+   "score": null
+  },
+  {
+   "query": "\tｋｋ测",
+   "content": "bCC İ\t\tｋｋ测B",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "ß试中ßb文",
+   "content": "İéaa",
+   "score": null
+  },
+  {
+   "query": " ",
+   "content": " ",
+   "score": 1000000.0
+  },
+  {
+   "query": "Ｂ",
+   "content": "axＢｋ",
+   "score": 6250.0
+  },
+  {
+   "query": "C试bİaé",
+   "content": "İ",
+   "score": null
+  },
+  {
+   "query": "\tCz",
+   "content": "ca",
+   "score": null
+  },
+  {
+   "query": " z试zé",
+   "content": "x😀ｋｋ中",
+   "score": null
+  },
+  {
+   "query": "Ｂ\n",
+   "content": "Ｂ\néCzＡ",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "A\nax",
+   "content": "\nA\nax试Ａ测B ßB试😀",
+   "score": 6333.333333333333
+  },
+  {
+   "query": "C",
+   "content": "ßC",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "\t\n",
+   "content": "中\t\n",
+   "score": 8333.333333333332
+  },
+  {
+   "query": "b",
+   "content": "cACxcｋ文b",
+   "score": 5625.0
+  },
+  {
+   "query": "Bｋ",
+   "content": "A\nßＡ",
+   "score": null
+  },
+  {
+   "query": "\n",
+   "content": "试z",
+   "score": null
+  },
+  {
+   "query": "bxB",
+   "content": "y",
+   "score": null
+  },
+  {
+   "query": "ｋ文",
+   "content": " 😀b\tｋ文c😀z",
+   "score": 6111.111111111111
+  },
+  {
+   "query": "试文BaC",
+   "content": "ｋ Bxｋb测😀\n",
+   "score": null
+  },
+  {
+   "query": "İz",
+   "content": "ｋＡ\n文cAß",
+   "score": null
+  },
+  {
+   "query": "z",
+   "content": "文éｋA中Céaz",
+   "score": 5555.555555555556
+  },
+  {
+   "query": "Ａ\tyＢ",
+   "content": "z测Ａ\tyＢ",
+   "score": 8333.333333333332
+  },
+  {
+   "query": "é\t",
+   "content": "x测中😀Ａ测\nc文ｋ\nB\nz",
+   "score": null
+  },
+  {
+   "query": "😀中\nｋ",
+   "content": "😀中\nｋｋ",
+   "score": 9000.0
+  },
+  {
+   "query": "文中b ",
+   "content": "zＢB\nBzzCc",
+   "score": null
+  },
+  {
+   "query": "中z ",
+   "content": "Ｂ中z ",
+   "score": 8750.0
+  },
+  {
+   "query": "Bybｋ B",
+   "content": "y测 ßz测C\tCＢ",
+   "score": null
+  },
+  {
+   "query": "b",
+   "content": "b文 ",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "😀试Ｂ",
+   "content": "a试😀试Ｂ测试测ßc",
+   "score": 6363.636363636364
+  },
+  {
+   "query": "C",
+   "content": "\nAyC",
+   "score": 6250.0
+  },
+  {
+   "query": "yyé中测c",
+   "content": "中文yyé中测c测acc",
+   "score": 7500.0
+  },
+  {
+   "query": "😀",
+   "content": "😀",
+   "score": 1000000.0
+  },
+  {
+   "query": "xß",
+   "content": "文",
+   "score": null
+  },
+  {
+   "query": "测b",
+   "content": "文 caİ",
+   "score": null
+  },
+  {
+   "query": "B试😀ßß",
+   "content": "aＡ\txB试😀ßß😀A \t",
+   "score": 7333.333333333334
+  },
+  {
+   "query": "aＢz",
+   "content": "ＡéBz文İaİ\ty\tB",
+   "score": 3946.4285714285716
+  },
+  {
+   "query": "测",
+   "content": "b\tzb zB中测ß",
+   "score": 5454.545454545454
+  },
+  {
+   "query": "A文é\t",
+   "content": "\nc中A\t\nA",
+   "score": null
+  },
+  {
+   "query": "c",
+   "content": "中b试\n文c",
+   "score": 5833.333333333333
+  },
+  {
+   "query": "x😀试C中Ａ",
+   "content": "AｋBｋİßy",
+   "score": null
+  },
+  {
+   "query": "e",
+   "content": "cİ😀Cｋb😀\néİCｋＢ",
+   "score": null
+  },
+  {
+   "query": "yéB试文",
+   "content": "\tßB",
+   "score": null
+  },
+  {
+   "query": "\t\t试B",
+   "content": "\t\t试B",
+   "score": 1000000.0
+  },
+  {
+   "query": "x",
+   "content": "aＢx",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "C中中",
+   "content": "cB文cc\nC中中",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "ßay",
+   "content": "ßayC\t😀b",
+   "score": 7500.0
+  },
+  {
+   "query": " ",
+   "content": "é\nß😀İ\t试ébＢcİ中",
+   "score": null
+  },
+  {
+   "query": "ＢＡßC",
+   "content": "yＢéİＢＡßC文Ａ😀ß试",
+   "score": 6562.5
+  },
+  {
+   "query": "测中中😀Ａİ",
+   "content": "😀试\n测xcbİ试",
+   "score": null
+  },
+  {
+   "query": "😀",
+   "content": "ßＢ😀ＢＢ",
+   "score": 5833.333333333333
+  },
+  {
+   "query": "中Cbİx",
+   "content": "ＢＢx\n试zＢß",
+   "score": null
+  },
+  {
+   "query": "C",
+   "content": "xbz İ",
+   "score": null
+  },
+  {
+   "query": "İacBß",
+   "content": "试İ文试\nAB😀ACİ",
+   "score": null
+  },
+  {
+   "query": "测z文",
+   "content": "cyＡＢ\néＡéAİcİ😀\n",
+   "score": null
+  },
+  {
+   "query": "é文c\t😀",
+   "content": "\n İ\n中",
+   "score": null
+  },
+  {
+   "query": "文\n\t",
+   "content": "😀b\tＢＢccＢyＡ",
+   "score": null
+  },
+  {
+   "query": "́试",
+   "content": "CİＢC\té试ｋ 中zİ",
+   "score": null
+  },
+  {
+   "query": "z 😀B文",
+   "content": "İｋC试y文测ｋ\ta测",
+   "score": null
+  },
+  {
+   "query": "cCy试BＡ",
+   "content": "试ßc中ßa\nｋ",
+   "score": null
+  },
+  {
+   "query": "z文",
+   "content": "Ａz文\n文z",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "BＢİaéc",
+   "content": "试z试ｋBßC",
+   "score": null
+  },
+  {
+   "query": "ｋ",
+   "content": "ｋ",
+   "score": 1000000.0
+  },
+  {
+   "query": "😀x ｋ\n",
+   "content": "测İ",
+   "score": null
+  },
+  {
+   "query": "Ａbx ",
+   "content": "Ｂ\nyİyb",
+   "score": null
+  },
+  {
+   "query": "  ｋA文y",
+   "content": "中éb",
+   "score": null
+  },
+  {
+   "query": "\t中 ",
+   "content": "\n😀BＢ文\nß文ｋ İ",
+   "score": null
+  },
+  {
+   "query": "z",
+   "content": "cA中ｋ试",
+   "score": null
+  },
+  {
+   "query": "试ß",
+   "content": "试ßc😀😀zＡyA\n",
+   "score": 6363.636363636364
+  },
+  {
+   "query": "z ",
+   "content": " 试xz ｋ",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "ｋß\tｋｋé",
+   "content": "Bz试Ａｋy",
+   "score": null
+  },
+  {
+   "query": "yAß",
+   "content": "\t文İ\ny",
+   "score": null
+  },
+  {
+   "query": "ｋC😀测x",
+   "content": "Az\n😀😀试ßbé",
+   "score": null
+  },
+  {
+   "query": "试c\t测é",
+   "content": "aécabbC\nİx Ａｋ\n",
+   "score": null
+  },
+  {
+   "query": "Ｂxé",
+   "content": "C中İİＡcC ｋＢy😀",
+   "score": null
+  },
+  {
+   "query": "B",
+   "content": "😀b试xB Cxｋa文 \t😀",
+   "score": 5357.142857142857
+  },
+  {
+   "query": "😀",
+   "content": "a文😀bB😀",
+   "score": 5833.333333333333
+  },
+  {
+   "query": "c",
+   "content": "cbＡCｋb😀😀A",
+   "score": 5555.555555555556
+  },
+  {
+   "query": "Ａ cbİ",
+   "content": "测Ａ",
+   "score": null
+  },
+  {
+   "query": "aé测试",
+   "content": "\nB\tzｋA",
+   "score": null
+  },
+  {
+   "query": "xz",
+   "content": "\nCxz😀试CzAｋ",
+   "score": 6000.0
+  },
+  {
+   "query": "z试Ｂ",
+   "content": "\n试文😀\nz试Ｂx",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "ß",
+   "content": "İAß文",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "Ａ中",
+   "content": "cxxＡ中",
+   "score": 7000.0
+  },
+  {
+   "query": "\t文\t😀试ß",
+   "content": "\t文\t😀试ß",
+   "score": 1000000.0
+  },
+  {
+   "query": "试xx ",
+   "content": "试xx ",
+   "score": 1000000.0
+  },
+  {
+   "query": "A测\n",
+   "content": "Ａßa",
+   "score": null
+  },
+  {
+   "query": "c中İ\nz",
+   "content": "x😀BA试ßB",
+   "score": null
+  },
+  {
+   "query": "İé\t\txx",
+   "content": "z\tb试ßß C \n\t",
+   "score": null
+  },
+  {
+   "query": " A",
+   "content": "é\t文😀İİ Az\tＡ",
+   "score": 5769.2307692307695
+  },
+  {
+   "query": "İb",
+   "content": "AßＡＢc中bİb",
+   "score": 6363.636363636364
+  },
+  {
+   "query": "İA中测İß",
+   "content": "测😀 中yßAb",
+   "score": null
+  },
+  {
+   "query": "ßaxx",
+   "content": "xＢbßaxx",
+   "score": 8125.0
+  },
+  {
+   "query": "试AxＡİ\t",
+   "content": "\nＢyCＢß测ßx😀Ａ😀",
+   "score": null
+  },
+  {
+   "query": "\t",
+   "content": "\t",
+   "score": 1000000.0
+  },
+  {
+   "query": "́cＢ 文yCaz",
+   "content": " écＢ 文yCaz",
+   "score": null
+  },
+  {
+   "query": "yｋCＢz",
+   "content": "试BＢ😀",
+   "score": null
+  },
+  {
+   "query": "ß",
+   "content": "\n试ß\t 试ＡİＡ",
+   "score": 5909.090909090909
+  },
+  {
+   "query": " ß中ｋ文",
+   "content": "试 cA测试文Ac",
+   "score": null
+  },
+  {
+   "query": "é文文",
+   "content": "xＢ文文😀测\n",
+   "score": null
+  },
+  {
+   "query": "测中Ａ\n",
+   "content": "ßＢéb测\n",
+   "score": null
+  },
+  {
+   "query": "é文c😀z",
+   "content": "\n测中B中İ中Bİ",
+   "score": null
+  },
+  {
+   "query": "😀ßİ中",
+   "content": "试😀😀ßİ中CＢ中",
+   "score": 7727.272727272727
+  },
+  {
+   "query": "Ａ",
+   "content": "BA中Ａ",
+   "score": 6250.0
+  },
+  {
+   "query": "bx测",
+   "content": "ABß",
+   "score": null
+  },
+  {
+   "query": "测",
+   "content": "Ｂ\t测BＢｋｋ",
+   "score": 5714.285714285714
+  },
+  {
+   "query": "y",
+   "content": "y",
+   "score": 1000000.0
+  },
+  {
+   "query": "Ｂ",
+   "content": "Ｂ",
+   "score": 1000000.0
+  },
+  {
+   "query": "́İ试ｋＢAyA中\tC xé",
+   "content": "éİ试ｋＢAyA中\tC xé",
+   "score": null
+  },
+  {
+   "query": "测试",
+   "content": "éＢ😀yßzz中ｋ测C😀zC",
+   "score": null
+  },
+  {
+   "query": "ＢC",
+   "content": "a文b ＢCß\n中\tAb",
+   "score": 5769.2307692307695
+  },
+  {
+   "query": "bｋb b",
+   "content": "aßß文",
+   "score": null
+  },
+  {
+   "query": "😀ßzx",
+   "content": "\n y\tBb",
+   "score": null
+  },
+  {
+   "query": "中😀ß",
+   "content": "İbbｋ\tß试z",
+   "score": null
+  },
+  {
+   "query": "x  Ａa",
+   "content": "AＡ文é中\nyx",
+   "score": null
+  },
+  {
+   "query": "A",
+   "content": "A AyＢ",
+   "score": 6000.0
+  },
+  {
+   "query": "a",
+   "content": "c😀Ｂ测😀Ａc\t试Ca中",
+   "score": 5416.666666666666
+  },
+  {
+   "query": "\n",
+   "content": "ß\n",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "ßyc试B测",
+   "content": "x\n中",
+   "score": null
+  },
+  {
+   "query": "c😀Ｂ\t\nxa",
+   "content": "c😀Ｂ\t\nxa\tb",
+   "score": 8888.888888888889
+  },
+  {
+   "query": "ｋz😀ßＡ试",
+   "content": "试Caaİ\tｋ测\t😀",
+   "score": null
+  },
+  {
+   "query": "测aＢ",
+   "content": "测aＢ",
+   "score": 1000000.0
+  },
+  {
+   "query": "测c",
+   "content": "试yßc测c",
+   "score": 6428.571428571428
+  },
+  {
+   "query": "Ｂ中Ａ",
+   "content": "Ｂ文Ｂ中ＡCB😀b文x",
+   "score": 6363.636363636364
+  },
+  {
+   "query": "试",
+   "content": "xc试测",
+   "score": 6250.0
+  },
+  {
+   "query": "bé",
+   "content": "ｋB\tＡ😀zB测z文",
+   "score": null
+  },
+  {
+   "query": "é\tx😀xb",
+   "content": "b\n试AＢＡyzbaé",
+   "score": null
+  },
+  {
+   "query": "ßｋA",
+   "content": "试Ｂ",
+   "score": null
+  },
+  {
+   "query": "😀测B ß",
+   "content": "yｋ测ＡyCBzB文xéＡé",
+   "score": null
+  },
+  {
+   "query": "ｋ",
+   "content": "文BİxbAAİB",
+   "score": null
+  },
+  {
+   "query": "yx试",
+   "content": "aｋ \nAİＡ",
+   "score": null
+  },
+  {
+   "query": "ｋ",
+   "content": "BＡz试",
+   "score": null
+  },
+  {
+   "query": "a",
+   "content": "文z中ß试xｋa",
+   "score": 5555.555555555556
+  },
+  {
+   "query": "yAa中 ß",
+   "content": "中Ｂｋİ中c测B中\t文\t",
+   "score": null
+  },
+  {
+   "query": " y",
+   "content": "b测İ\tİ试试😀",
+   "score": null
+  },
+  {
+   "query": "试é\t\tAzＢyz",
+   "content": "😀试é\t\tAzＢyz文",
+   "score": 9090.909090909092
+  },
+  {
+   "query": "yc\n",
+   "content": "Ａ\t 中 CCBB",
+   "score": null
+  },
+  {
+   "query": "中\ta文",
+   "content": "ßＢ",
+   "score": null
+  },
+  {
+   "query": "ß",
+   "content": "ß",
+   "score": 1000000.0
+  },
+  {
+   "query": "ß文é é中",
+   "content": "ß文é é中中éz",
+   "score": 8500.0
+  },
+  {
+   "query": "ｋ",
+   "content": "中  yｋ",
+   "score": 6000.0
+  },
+  {
+   "query": "Ｂ",
+   "content": "试😀bßß文Ｂİx测",
+   "score": 5384.615384615385
+  },
+  {
+   "query": "Ａİ",
+   "content": "bİBｋＢaCＡİ",
+   "score": 6363.636363636364
+  },
+  {
+   "query": "C\n😀ßz",
+   "content": "z试ＢßC",
+   "score": null
+  },
+  {
+   "query": "a文\t",
+   "content": "y",
+   "score": null
+  },
+  {
+   "query": "😀😀 ß文",
+   "content": "ＢaxCbＢc\tßéAB文测",
+   "score": null
+  },
+  {
+   "query": "ＡzＢ文b",
+   "content": "x\ncｋＡzＢ文bc",
+   "score": 7500.0
+  },
+  {
+   "query": "\tＡ",
+   "content": "éC文",
+   "score": null
+  },
+  {
+   "query": "\n",
+   "content": "é\n",
+   "score": 7500.0
+  },
+  {
+   "query": "ßzＡx",
+   "content": "试zｋ测",
+   "score": null
+  },
+  {
+   "query": "z",
+   "content": "C试c测a Ａ测zé中",
+   "score": 5454.545454545454
+  },
+  {
+   "query": "a中试BCz",
+   "content": "Ｂa中试BCz测",
+   "score": 8750.0
+  },
+  {
+   "query": "C",
+   "content": "éİyx试z",
+   "score": null
+  },
+  {
+   "query": "A",
+   "content": "cbCAAＢßB",
+   "score": 5555.555555555556
+  },
+  {
+   "query": "a测",
+   "content": "C",
+   "score": null
+  },
+  {
+   "query": "ß",
+   "content": "\nＢC",
+   "score": null
+  },
+  {
+   "query": "A",
+   "content": "bA",
+   "score": 7500.0
+  },
+  {
+   "query": "ｋ",
+   "content": "ｋy",
+   "score": 7500.0
+  },
+  {
+   "query": "试ＡC😀",
+   "content": "İ试ＡC😀 yzｋ",
+   "score": 7000.0
+  },
+  {
+   "query": "测试",
+   "content": "B文\tＢéßCß",
+   "score": null
+  },
+  {
+   "query": "C文文文试",
+   "content": "Ｂ测éx\ny试\n",
+   "score": null
+  },
+  {
+   "query": "c",
+   "content": "\tA",
+   "score": null
+  },
+  {
+   "query": "x C\tyaB文",
+   "content": "cｋｋyczx C\tyaB文",
+   "score": 7857.142857142857
+  },
+  {
+   "query": "xé",
+   "content": "C\néyy文中\nｋxéß C",
+   "score": 5666.666666666667
+  },
+  {
+   "query": "́测",
+   "content": "xyß😀\ny😀试é测",
+   "score": null
+  },
+  {
+   "query": "😀ßcＢc",
+   "content": "试cz试z Ａ试",
+   "score": null
+  },
+  {
+   "query": "\n",
+   "content": "测测😀Ａyß\n",
+   "score": 5625.0
+  },
+  {
+   "query": "ｋx文y文",
+   "content": "中ｋx文y文",
+   "score": 9166.666666666668
+  },
+  {
+   "query": " ",
+   "content": " ",
+   "score": 1000000.0
+  },
+  {
+   "query": "\t ",
+   "content": "bxz",
+   "score": null
+  },
+  {
+   "query": " ＡC",
+   "content": "Ａy\téx测xｋ",
+   "score": null
+  },
+  {
+   "query": "Ａ\tB测A\t文Aa",
+   "content": "AＡ\tB测A\t文Aa\t",
+   "score": 9090.909090909092
+  },
+  {
+   "query": "cßＡ",
+   "content": "xccßＡ\t",
+   "score": 7857.142857142857
+  },
+  {
+   "query": "c😀ßa文",
+   "content": "测\tİＡ中测A😀",
+   "score": null
+  },
+  {
+   "query": "İ",
+   "content": "中z\n\nßyy测C\n",
+   "score": null
+  },
+  {
+   "query": "y试中a\té",
+   "content": "试By文\tｋ文测Bx",
+   "score": null
+  },
+  {
+   "query": "B\n试ACB",
+   "content": "C\nßＡ\t",
+   "score": null
+  },
+  {
+   "query": "ccİ",
+   "content": "zccİ",
+   "score": 9000.0
+  },
+  {
+   "query": "aA",
+   "content": "aA ",
+   "score": 8333.333333333332
+  },
+  {
+   "query": "Bßyy中a",
+   "content": "b试 Ba\tccB",
+   "score": null
+  },
+  {
+   "query": "ｋ\n测\n",
+   "content": "\tｋ\n测\nx测zzＢＢ",
+   "score": 6818.181818181818
+  },
+  {
+   "query": "试\t测",
+   "content": "试试试",
+   "score": null
+  },
+  {
+   "query": "文z",
+   "content": "zézＡ\n😀试ｋ文zbＢb",
+   "score": 5769.2307692307695
+  },
+  {
+   "query": "B😀\tBB",
+   "content": "Ａ中Ｂ",
+   "score": null
+  },
+  {
+   "query": "中bＢéＢa",
+   "content": "Ｂ\t 😀中Ａ",
+   "score": null
+  },
+  {
+   "query": "\nB",
+   "content": "bßＡＢ\nB中cc",
+   "score": 6000.0
+  },
+  {
+   "query": "c",
+   "content": "éßzｋ\n\té😀ßc",
+   "score": 5416.666666666666
+  },
+  {
+   "query": "\n",
+   "content": "z",
+   "score": null
+  },
+  {
+   "query": "文 😀Ｂ试",
+   "content": "文",
+   "score": null
+  },
+  {
+   "query": "😀测xy",
+   "content": "😀测xy 测文é \t \t",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "Ａ",
+   "content": "x\tz😀ｋｋ",
+   "score": null
+  },
+  {
+   "query": "Ａ",
+   "content": "ßbｋbＡ",
+   "score": 5833.333333333333
+  },
+  {
+   "query": "zＢＡＡy",
+   "content": "éAAbc\n中ＡA",
+   "score": null
+  },
+  {
+   "query": "中ß",
+   "content": "b中ß",
+   "score": 8750.0
+  },
+  {
+   "query": "文",
+   "content": "😀ßBＡéＡ\né😀😀é测B文",
+   "score": 5333.333333333334
+  },
+  {
+   "query": "béxb文",
+   "content": "C文😀x\t中",
+   "score": null
+  },
+  {
+   "query": "A",
+   "content": "cＢy",
+   "score": null
+  },
+  {
+   "query": "İ",
+   "content": "İ",
+   "score": 1000000.0
+  },
+  {
+   "query": "y",
+   "content": "中😀😀xＡＢbyaCİ\ny",
+   "score": 5357.142857142857
+  },
+  {
+   "query": "\n",
+   "content": "İayb\nx\n",
+   "score": 5625.0
+  },
+  {
+   "query": "试",
+   "content": "İéＢB中xbİ试中",
+   "score": 5416.666666666666
+  },
+  {
+   "query": "试试ßA文b",
+   "content": "Ｂ文😀测ｋé😀xßyéa",
+   "score": null
+  },
+  {
+   "query": "A",
+   "content": "ＡAİ 测试试\nA",
+   "score": 5500.0
+  },
+  {
+   "query": "Béaa\t",
+   "content": "Ab测\t",
+   "score": null
+  },
+  {
+   "query": "İｋ测ＢＢ",
+   "content": "y\t\tbBBbC测",
+   "score": null
+  },
+  {
+   "query": "ＡcyC B",
+   "content": "z测A测xx",
+   "score": null
+  },
+  {
+   "query": "Ｂ",
+   "content": "C测试\téa\tＡ",
+   "score": null
+  },
+  {
+   "query": " ",
+   "content": " x",
+   "score": 7500.0
+  },
+  {
+   "query": "文",
+   "content": "İ éİaß试ABaaC",
+   "score": null
+  },
+  {
+   "query": "AA测中A",
+   "content": "ßAAＡｋaİa c😀中",
+   "score": null
+  },
+  {
+   "query": "\n Ｂ\nA",
+   "content": "y试xßA\n Ｂ\nA",
+   "score": 7272.727272727272
+  },
+  {
+   "query": " ",
+   "content": "中ßB\tｋyß C",
+   "score": 5454.545454545454
+  },
+  {
+   "query": "试yＢ\n测b",
+   "content": "Bya\néA\nß\n中İ",
+   "score": null
+  },
+  {
+   "query": "Ac",
+   "content": "试C😀ＡAAＢAcz",
+   "score": 6000.0
+  },
+  {
+   "query": "文",
+   "content": "文",
+   "score": 1000000.0
+  },
+  {
+   "query": "Abb",
+   "content": "é\taAbb文",
+   "score": 7142.857142857143
+  },
+  {
+   "query": "试",
+   "content": "yaB中ßa试ＢCAA",
+   "score": 5416.666666666666
+  },
+  {
+   "query": "b",
+   "content": "\tbＢ",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "Ａ",
+   "content": "yＡ",
+   "score": 7500.0
+  },
+  {
+   "query": "zＢ",
+   "content": " ßｋß ßaＢBC测xｋé",
+   "score": null
+  },
+  {
+   "query": "C文文",
+   "content": "éxAa",
+   "score": null
+  },
+  {
+   "query": "Ａ测😀A",
+   "content": "Ａ",
+   "score": null
+  },
+  {
+   "query": "e",
+   "content": "测é😀",
+   "score": null
+  },
+  {
+   "query": "ＡaxA",
+   "content": " abßＡaxA",
+   "score": 7222.222222222223
+  },
+  {
+   "query": "试\nyß",
+   "content": "中İA\n中İｋ测\tB",
+   "score": null
+  },
+  {
+   "query": "Ａx",
+   "content": "bİbCb试ＡxzzＡ",
+   "score": 5833.333333333333
+  },
+  {
+   "query": "\n",
+   "content": "x测😀中z\n\tＢ文",
+   "score": 5555.555555555556
+  },
+  {
+   "query": "Ｂß",
+   "content": "文ｋİ试\nbＢß",
+   "score": 6500.0
+  },
+  {
+   "query": " ",
+   "content": " ｋ ",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "文😀",
+   "content": "C测C文😀",
+   "score": 7000.0
+  },
+  {
+   "query": "\ty😀xc😀z",
+   "content": "Acy\ty😀xc😀z中z",
+   "score": 7916.666666666667
+  },
+  {
+   "query": "́Ａya",
+   "content": "A中éＡyayc",
+   "score": null
+  },
+  {
+   "query": "é文bＢb",
+   "content": "\t😀aa",
+   "score": null
+  },
+  {
+   "query": "Ａ",
+   "content": "AAＡ文测",
+   "score": 6000.0
+  },
+  {
+   "query": "\t\n",
+   "content": "测yＡxa ",
+   "score": null
+  },
+  {
+   "query": "AcC文",
+   "content": "İ测yｋx 试é",
+   "score": null
+  },
+  {
+   "query": "AA",
+   "content": "z😀Ａ C İßA测BßAA",
+   "score": 5588.235294117647
+  },
+  {
+   "query": "B",
+   "content": "Ｂ测测Ｂ\nＡ测c试aİB😀",
+   "score": 5357.142857142857
+  },
+  {
+   "query": "x",
+   "content": "中试\tAx",
+   "score": 6000.0
+  },
+  {
+   "query": "xaＢ中z文",
+   "content": "é\t",
+   "score": null
+  },
+  {
+   "query": "文",
+   "content": "zabB",
+   "score": null
+  },
+  {
+   "query": "文ｋ\nＡ",
+   "content": "ß文İ\n",
+   "score": null
+  },
+  {
+   "query": "cＡ",
+   "content": "a\nßAy",
+   "score": null
+  },
+  {
+   "query": "😀ｋéİ",
+   "content": "😀ｋéİy",
+   "score": 9166.666666666668
+  },
+  {
+   "query": "zBİ",
+   "content": "\n\tCaＢ中cb",
+   "score": null
+  },
+  {
+   "query": "😀",
+   "content": "ß😀A😀",
+   "score": 6000.0
+  },
+  {
+   "query": "😀 😀",
+   "content": "CｋyＢx😀测İ",
+   "score": null
+  },
+  {
+   "query": "abB",
+   "content": "中C文中Ａ",
+   "score": null
+  },
+  {
+   "query": "éCB\t😀AéC😀",
+   "content": "😀试😀éCB\t😀AéC😀",
+   "score": 8750.0
+  },
+  {
+   "query": "😀Abxz测",
+   "content": "😀Abxz测",
+   "score": 1000000.0
+  },
+  {
+   "query": "a",
+   "content": "Aa",
+   "score": 7500.0
+  },
+  {
+   "query": "试",
+   "content": "试",
+   "score": 1000000.0
+  },
+  {
+   "query": "İ",
+   "content": " x bx中ｋa\nßＡy",
+   "score": null
+  },
+  {
+   "query": " 测试b中试ｋc文中",
+   "content": "İé文😀 测试b中试ｋc文中",
+   "score": 8333.333333333332
+  },
+  {
+   "query": "测",
+   "content": "测文",
+   "score": 7500.0
+  },
+  {
+   "query": "Ａb",
+   "content": "Ａé测Ａbİ试C",
+   "score": 6111.111111111111
+  },
+  {
+   "query": "测ｋ",
+   "content": "İ测z\n中  AAA\n",
+   "score": null
+  },
+  {
+   "query": "c",
+   "content": "ｋ\t文czyA",
+   "score": 5714.285714285714
+  },
+  {
+   "query": "AéByx",
+   "content": "AéByx",
+   "score": 1000000.0
+  },
+  {
+   "query": "\nx测C",
+   "content": "Ａ\n😀Ａ\nx测Cｋéz",
+   "score": 6818.181818181818
+  },
+  {
+   "query": "ｋA",
+   "content": "cｋA",
+   "score": 8333.333333333332
+  },
+  {
+   "query": "文ｋ",
+   "content": "Ａ文xA\tßC中",
+   "score": null
+  },
+  {
+   "query": "\té\tİa",
+   "content": "İxß z\t \tx",
+   "score": null
+  },
+  {
+   "query": "Azｋ",
+   "content": " c试B\tAzｋé\t文z😀",
+   "score": 6153.846153846154
+  },
+  {
+   "query": "a",
+   "content": "中aC",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "y",
+   "content": "zßAİ\n",
+   "score": null
+  },
+  {
+   "query": "😀 \nyß",
+   "content": "xzｋbC😀文é测文",
+   "score": null
+  },
+  {
+   "query": "\n",
+   "content": "Ｂ中\nz",
+   "score": 6250.0
+  },
+  {
+   "query": "ß",
+   "content": "ß",
+   "score": 1000000.0
+  },
+  {
+   "query": "İİＢＡ\t",
+   "content": "A😀中yCzｋz\nＡz",
+   "score": null
+  },
+  {
+   "query": "文Ａé😀文",
+   "content": "😀Ａ\né文azz zｋ文",
+   "score": null
+  },
+  {
+   "query": "\t",
+   "content": "中测\tb",
+   "score": 6250.0
+  },
+  {
+   "query": "😀😀\t",
+   "content": "İßİb试",
+   "score": null
+  },
+  {
+   "query": "试a试",
+   "content": "文A测AyBc",
+   "score": null
+  },
+  {
+   "query": "x试C文文",
+   "content": "😀测C测😀测ＢB文bé\t😀",
+   "score": null
+  },
+  {
+   "query": "ß",
+   "content": "zｋ文yＢｋy\taß",
+   "score": 5909.090909090909
+  },
+  {
+   "query": "测😀中",
+   "content": "Ｂｋ试b\t\tCＡbB",
+   "score": null
+  },
+  {
+   "query": "c",
+   "content": "C\n😀BB \n\t😀Aa\tB",
+   "score": 5384.615384615385
+  },
+  {
+   "query": "Ａ😀",
+   "content": "\nbＡ",
+   "score": null
+  },
+  {
+   "query": "Ｂ",
+   "content": "试Ｂ",
+   "score": 7500.0
+  },
+  {
+   "query": "ｋ",
+   "content": "B",
+   "score": null
+  },
+  {
+   "query": "Ａİb",
+   "content": "Ｂ测😀测测中A\t文 😀测",
+   "score": null
+  },
+  {
+   "query": "ｋ",
+   "content": "Ａ😀\nßx文y文文ｋ",
+   "score": 5454.545454545454
+  },
+  {
+   "query": "\t",
+   "content": "Ｂé试 ＡbA\t😀\n测ßＡＢ",
+   "score": 5333.333333333334
+  },
+  {
+   "query": "z",
+   "content": " A 试z",
+   "score": 6000.0
+  },
+  {
+   "query": "测中",
+   "content": "测中y",
+   "score": 8333.333333333332
+  },
+  {
+   "query": "Ａ",
+   "content": "CＡ",
+   "score": 7500.0
+  },
+  {
+   "query": "文cxz\t\t",
+   "content": "Bb\nc",
+   "score": null
+  },
+  {
+   "query": "\n",
+   "content": "ß试\t\nCİ\tＡ😀z\nİ",
+   "score": 5333.333333333334
+  },
+  {
+   "query": "Ay",
+   "content": "xczya",
+   "score": null
+  },
+  {
+   "query": "İ\ncc\n测",
+   "content": "😀ＡＢ",
+   "score": null
+  },
+  {
+   "query": "ßxİＡz",
+   "content": "\n测ßéßxİＡzC中İ中",
+   "score": 7058.823529411764
+  },
+  {
+   "query": "éＢ",
+   "content": "aＡ中 AＡ中yＡＡＡé",
+   "score": null
+  },
+  {
+   "query": "😀",
+   "content": "😀",
+   "score": 1000000.0
+  },
+  {
+   "query": "İｋ测中ß",
+   "content": "éaz试b",
+   "score": null
+  },
+  {
+   "query": "b",
+   "content": "文xb",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "x",
+   "content": "Ｂxßb😀Ｂ",
+   "score": 5714.285714285714
+  },
+  {
+   "query": "ßb中a",
+   "content": "\ta\tＢb试x\t试测Ayß",
+   "score": null
+  },
+  {
+   "query": "Ab\t\t\nß",
+   "content": "İ",
+   "score": null
+  },
+  {
+   "query": "AｋİC",
+   "content": "AｋİC\t CAx测xＡy\n",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "文",
+   "content": "文",
+   "score": 1000000.0
+  },
+  {
+   "query": "Ａ",
+   "content": "ＡＡ",
+   "score": 7500.0
+  },
+  {
+   "query": " ",
+   "content": "\t zA文ßBCc\t",
+   "score": 5454.545454545454
+  },
+  {
+   "query": "试é\n",
+   "content": "cyＡ",
+   "score": null
+  },
+  {
+   "query": "a",
+   "content": "ＡＡx\nAİ Aca\ty",
+   "score": 5384.615384615385
+  },
+  {
+   "query": "z",
+   "content": "试C😀ＡA ＡA 😀A",
+   "score": null
+  },
+  {
+   "query": "Ａｋ",
+   "content": "ｋCzzB\tİ😀ßＡｋb",
+   "score": 5714.285714285714
+  },
+  {
+   "query": "中ßxＢ\t中",
+   "content": "z\n",
+   "score": null
+  },
+  {
+   "query": "CＢ文",
+   "content": "aaBCＢ文",
+   "score": 7500.0
+  },
+  {
+   "query": "ｋß\t试文",
+   "content": "BİzxｋｋCy文😀zy İ",
+   "score": null
+  },
+  {
+   "query": "bc",
+   "content": "bc",
+   "score": 1000000.0
+  },
+  {
+   "query": "文yéAc",
+   "content": "A试AaxAx试  aAİ",
+   "score": null
+  },
+  {
+   "query": "文",
+   "content": "\t aza",
+   "score": null
+  },
+  {
+   "query": "bｋy测ax",
+   "content": "ｋ\n\téb b ßcay",
+   "score": null
+  },
+  {
+   "query": "B",
+   "content": "Ａé aＡBC😀ｋé\n\tb",
+   "score": 5384.615384615385
+  },
+  {
+   "query": "ＡycＡ\tCa",
+   "content": "\nＡycＡ\tCa",
+   "score": 9375.0
+  },
+  {
+   "query": "中",
+   "content": "中 İ中\t",
+   "score": 5833.333333333333
+  },
+  {
+   "query": "文B中ß",
+   "content": "测bz",
+   "score": null
+  },
+  {
+   "query": "中Ｂ文 测Ｂ",
+   "content": "c测试x ｋＢécéB",
+   "score": null
+  },
+  {
+   "query": "AC",
+   "content": " ＡbßbéİA\tＡcbyＡ",
+   "score": 5625.0
+  },
+  {
+   "query": "\n",
+   "content": "ßzé\t\n中\t中c",
+   "score": 5500.0
+  },
+  {
+   "query": "测测",
+   "content": "xİCｋ中文 \t B测测",
+   "score": 5769.2307692307695
+  },
+  {
+   "query": "z测",
+   "content": " byyyz 中文试",
+   "score": null
+  },
+  {
+   "query": "ß\né",
+   "content": "cßß",
+   "score": null
+  },
+  {
+   "query": " bx",
+   "content": "ßßAA bxＡ😀é",
+   "score": 6250.0
+  },
+  {
+   "query": "y",
+   "content": "xB文yC 中\n",
+   "score": 5625.0
+  },
+  {
+   "query": "C Ｂ",
+   "content": "\tC",
+   "score": null
+  },
+  {
+   "query": "y",
+   "content": "\tayC试y\t",
+   "score": 5714.285714285714
+  },
+  {
+   "query": "AＡｋby",
+   "content": "Ｂßaß试AＡｋbyBy",
+   "score": 6785.714285714286
+  },
+  {
+   "query": "c",
+   "content": "试中xc",
+   "score": 6250.0
+  },
+  {
+   "query": "xＡ",
+   "content": "xＡ",
+   "score": 1000000.0
+  },
+  {
+   "query": "文Ａz\tBB",
+   "content": "zİİＡB",
+   "score": null
+  },
+  {
+   "query": "b",
+   "content": "Ａ测ＡaＢayCza",
+   "score": 5500.0
+  },
+  {
+   "query": "é",
+   "content": "İy测Ｂ\nİbbaéßx",
+   "score": 5333.333333333334
+  },
+  {
+   "query": "xBCCｋ",
+   "content": "测éİ\t 试😀 zAcy测",
+   "score": null
+  },
+  {
+   "query": "ßa",
+   "content": "ßa\t",
+   "score": 8750.0
+  },
+  {
+   "query": " 文ß",
+   "content": "c测zzＡ中ß 测",
+   "score": null
+  },
+  {
+   "query": "试",
+   "content": "ß c试\ny测",
+   "score": 5625.0
+  },
+  {
+   "query": " 😀a试ｋ",
+   "content": "az 😀测ｋ\t文xBßＢ试ß",
+   "score": null
+  },
+  {
+   "query": "测Aß测😀yé",
+   "content": "测Aß测😀yéB测",
+   "score": 9000.0
+  },
+  {
+   "query": "测Ｂcİ",
+   "content": "ß测Ｂcİ",
+   "score": 8571.428571428572
+  },
+  {
+   "query": "A",
+   "content": "Ｂb测CBéİx😀AA",
+   "score": 5416.666666666666
+  },
+  {
+   "query": "测",
+   "content": "Ｂz文x试试\n测Ａz",
+   "score": 5500.0
+  },
+  {
+   "query": "z",
+   "content": "Ａ文B\tc中",
+   "score": null
+  },
+  {
+   "query": "zAy",
+   "content": "ｋzAy",
+   "score": 8750.0
+  },
+  {
+   "query": "z😀试",
+   "content": "z😀试",
+   "score": 1000000.0
+  },
+  {
+   "query": "a",
+   "content": "试ay",
+   "score": 6666.666666666666
+  },
+  {
+   "query": "😀试xxCA",
+   "content": "ｋＡ",
+   "score": null
+  },
+  {
+   "query": "中",
+   "content": "中",
+   "score": 1000000.0
+  },
+  {
+   "query": "中A",
+   "content": "é中Az",
+   "score": 7500.0
+  },
+  {
+   "query": "é试ézxC",
+   "content": "Czbyxß",
+   "score": null
+  },
+  {
+   "query": " 😀é\txx",
+   "content": "é测\t试中测ßé\tézAｋ",
+   "score": null
+  },
+  {
+   "query": "B",
+   "content": "İ\t试ＢCyßAzＡa\n中 ",
+   "score": 5312.5
+  },
+  {
+   "query": "文\ny",
+   "content": "测Bbacz文\nyy中A",
+   "score": 6250.0
+  },
+  {
+   "query": "ß",
+   "content": "A\tß",
+   "score": 7500.0
+  },
+  {
+   "query": "文测试Ａß",
+   "content": "AİaＢbß\n",
+   "score": null
+  },
+  {
+   "query": "e",
+   "content": "C文Ａé",
+   "score": null
+  },
+  {
+   "query": "试😀yß 试",
+   "content": "xCz\t\n试",
+   "score": null
+  },
+  {
+   "query": "😀",
+   "content": "Ａé😀a测z测",
+   "score": 5714.285714285714
+  },
+  {
+   "query": "\n\tＢｋ",
+   "content": "zcc",
+   "score": null
+  },
+  {
+   "query": "ｋｋ试😀",
+   "content": "a测Ｂzxxz测中\tA测",
+   "score": null
+  },
+  {
+   "query": "\tzé试中bİＢ",
+   "content": "Ｂ中B\n\tzé试中bİＢＡ中",
+   "score": 8000.0
+  }
+ ],
+ "rank": [
+  {
+   "query": "",
+   "kind": "all",
+   "ids": [
+    "id1",
+    "id2",
+    "id3",
+    "id4",
+    "id5",
+    "id6",
+    "id7",
+    "id8"
+   ],
+   "scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "query": "",
+   "kind": "text",
+   "ids": [
+    "id1",
+    "id2",
+    "id3",
+    "id4",
+    "id7",
+    "id8"
+   ],
+   "scores": [
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "query": "",
+   "kind": "image",
+   "ids": [
+    "id5"
+   ],
+   "scores": [
+    0.0
+   ]
+  },
+  {
+   "query": "",
+   "kind": "files",
+   "ids": [
+    "id6"
+   ],
+   "scores": [
+    0.0
+   ]
+  },
+  {
+   "query": "",
+   "kind": "favorites",
+   "ids": [
+    "id3",
+    "id7"
+   ],
+   "scores": [
+    0.0,
+    0.0
+   ]
+  },
+  {
+   "query": "clip",
+   "kind": "all",
+   "ids": [
+    "id3",
+    "id2",
+    "id4",
+    "id1"
+   ],
+   "scores": [
+    1000000.0,
+    6176.470588235294,
+    6176.470588235294,
+    6176.470588235294
+   ]
+  },
+  {
+   "query": "clip",
+   "kind": "text",
+   "ids": [
+    "id3",
+    "id2",
+    "id4",
+    "id1"
+   ],
+   "scores": [
+    1000000.0,
+    6176.470588235294,
+    6176.470588235294,
+    6176.470588235294
+   ]
+  },
+  {
+   "query": "clip",
+   "kind": "image",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "clip",
+   "kind": "files",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "clip",
+   "kind": "favorites",
+   "ids": [
+    "id3"
+   ],
+   "scores": [
+    1000000.0
+   ]
+  },
+  {
+   "query": "CLIP",
+   "kind": "all",
+   "ids": [
+    "id3",
+    "id2",
+    "id4",
+    "id1"
+   ],
+   "scores": [
+    1000000.0,
+    6176.470588235294,
+    6176.470588235294,
+    6176.470588235294
+   ]
+  },
+  {
+   "query": "CLIP",
+   "kind": "text",
+   "ids": [
+    "id3",
+    "id2",
+    "id4",
+    "id1"
+   ],
+   "scores": [
+    1000000.0,
+    6176.470588235294,
+    6176.470588235294,
+    6176.470588235294
+   ]
+  },
+  {
+   "query": "CLIP",
+   "kind": "image",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "CLIP",
+   "kind": "files",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "CLIP",
+   "kind": "favorites",
+   "ids": [
+    "id3"
+   ],
+   "scores": [
+    1000000.0
+   ]
+  },
+  {
+   "query": "manager",
+   "kind": "all",
+   "ids": [
+    "id2",
+    "id1"
+   ],
+   "scores": [
+    7058.823529411764,
+    7058.823529411764
+   ]
+  },
+  {
+   "query": "manager",
+   "kind": "text",
+   "ids": [
+    "id2",
+    "id1"
+   ],
+   "scores": [
+    7058.823529411764,
+    7058.823529411764
+   ]
+  },
+  {
+   "query": "manager",
+   "kind": "image",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "manager",
+   "kind": "files",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "manager",
+   "kind": "favorites",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "image",
+   "kind": "all",
+   "ids": [
+    "id5",
+    "id2",
+    "id1"
+   ],
+   "scores": [
+    6785.714285714286,
+    3756.302521008404,
+    3756.302521008404
+   ]
+  },
+  {
+   "query": "image",
+   "kind": "text",
+   "ids": [
+    "id2",
+    "id1"
+   ],
+   "scores": [
+    3756.302521008404,
+    3756.302521008404
+   ]
+  },
+  {
+   "query": "image",
+   "kind": "image",
+   "ids": [
+    "id5"
+   ],
+   "scores": [
+    6785.714285714286
+   ]
+  },
+  {
+   "query": "image",
+   "kind": "files",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "image",
+   "kind": "favorites",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "txt",
+   "kind": "all",
+   "ids": [
+    "id6",
+    "id4"
+   ],
+   "scores": [
+    5714.285714285714,
+    3757.3529411764707
+   ]
+  },
+  {
+   "query": "txt",
+   "kind": "text",
+   "ids": [
+    "id4"
+   ],
+   "scores": [
+    3757.3529411764707
+   ]
+  },
+  {
+   "query": "txt",
+   "kind": "image",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "txt",
+   "kind": "files",
+   "ids": [
+    "id6"
+   ],
+   "scores": [
+    5714.285714285714
+   ]
+  },
+  {
+   "query": "txt",
+   "kind": "favorites",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "code",
+   "kind": "all",
+   "ids": [
+    "id8",
+    "id2",
+    "id1"
+   ],
+   "scores": [
+    7857.142857142857,
+    1551.4705882352941,
+    1551.4705882352941
+   ]
+  },
+  {
+   "query": "code",
+   "kind": "text",
+   "ids": [
+    "id8",
+    "id2",
+    "id1"
+   ],
+   "scores": [
+    7857.142857142857,
+    1551.4705882352941,
+    1551.4705882352941
+   ]
+  },
+  {
+   "query": "code",
+   "kind": "image",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "code",
+   "kind": "files",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "code",
+   "kind": "favorites",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "ed",
+   "kind": "all",
+   "ids": [
+    "id7",
+    "id8"
+   ],
+   "scores": [
+    6111.111111111111,
+    5500.0
+   ]
+  },
+  {
+   "query": "ed",
+   "kind": "text",
+   "ids": [
+    "id7",
+    "id8"
+   ],
+   "scores": [
+    6111.111111111111,
+    5500.0
+   ]
+  },
+  {
+   "query": "ed",
+   "kind": "image",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "ed",
+   "kind": "files",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "ed",
+   "kind": "favorites",
+   "ids": [
+    "id7"
+   ],
+   "scores": [
+    6111.111111111111
+   ]
+  },
+  {
+   "query": "zzz",
+   "kind": "all",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "zzz",
+   "kind": "text",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "zzz",
+   "kind": "image",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "zzz",
+   "kind": "files",
+   "ids": [],
+   "scores": []
+  },
+  {
+   "query": "zzz",
+   "kind": "favorites",
+   "ids": [],
+   "scores": []
+  }
+ ]
+}

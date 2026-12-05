@@ -1,0 +1,164 @@
+/* Self-drawn context menu and in-app confirmation dialog (ui-spec §8 / §11). */
+
+/* ------------------------------------------------------------- context menu */
+
+.cs-menu {
+  position: fixed;
+  z-index: 120;
+  min-width: 150px;
+  max-width: calc(100vw - 8px);
+  padding: 5px 0;
+  background: var(--menu);
+  color: var(--text);
+  border: 1px solid var(--menu-separator);
+  border-radius: var(--radius-menu);
+  box-shadow: 0 10px 28px rgba(8, 20, 40, 0.18);
+  font-size: var(--font-popup);
+  overflow: hidden;
+}
+
+.cs-menu.is-compact {
+  min-width: 112px;
+}
+
+.cs-menu-item {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  width: calc(100% - 12px);
+  margin: 0 6px;
+  padding: 6px 8px;
+  border-radius: var(--radius-menu-item);
+  color: var(--text);
+  font-size: var(--font-popup);
+  text-align: left;
+}
+
+.cs-menu-item:hover:not(:disabled) {
+  background: var(--menu-hover);
+  color: var(--text);
+}
+
+.cs-menu-item:disabled {
+  color: var(--menu-disabled);
+}
+
+.cs-menu-icon {
+  flex: none;
+  width: 14px;
+  height: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+}
+
+.cs-menu-item:hover:not(:disabled) .cs-menu-icon {
+  color: var(--text);
+}
+
+.cs-menu-item:disabled .cs-menu-icon {
+  color: var(--menu-disabled);
+}
+
+.cs-menu-label {
+  flex: 1;
+  min-width: 0;
+  padding-right: 20px;
+  white-space: nowrap;
+}
+
+.cs-menu.is-compact .cs-menu-label {
+  padding-right: 0;
+}
+
+.cs-menu-shortcut {
+  flex: none;
+  margin-left: auto;
+  color: var(--muted);
+  font-size: var(--font-popup);
+}
+
+.cs-menu-item:disabled .cs-menu-shortcut {
+  color: var(--menu-disabled);
+}
+
+.cs-menu-separator {
+  height: 1px;
+  margin: 2px 14px;
+  background: var(--menu-separator);
+}
+
+/* ------------------------------------------------------------ confirm dialog */
+
+.panel-modal {
+  position: absolute;
+  inset: 0;
+  z-index: 200;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+  background: var(--overlay-veil);
+  backdrop-filter: blur(2px);
+}
+
+.confirm-card {
+  width: min(420px, 100%);
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  padding: 20px 22px 18px;
+  background: var(--card);
+  color: var(--text);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-settings);
+  box-shadow: 0 12px 28px rgba(8, 20, 40, 0.28);
+}
+
+.confirm-title {
+  font-size: calc(var(--font-settings-title) + 1px);
+  font-weight: 650;
+  color: var(--text);
+}
+
+.confirm-body {
+  font-size: var(--font-settings-label);
+  line-height: 1.5;
+  color: var(--muted);
+}
+
+.confirm-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
+  margin-top: 6px;
+}
+
+.confirm-button {
+  padding: 7px 10px;
+  border-radius: 9px;
+  font-size: var(--font-settings-control);
+  color: var(--text);
+  background: var(--control);
+  border: 1px solid var(--overlay-border);
+}
+
+.confirm-button:hover {
+  background: var(--overlay-hover);
+}
+
+.confirm-button:focus-visible {
+  outline: 1px solid var(--accent-focus);
+  outline-offset: 1px;
+}
+
+.confirm-button.is-danger {
+  background: var(--danger);
+  border-color: transparent;
+  color: var(--danger-text);
+}
+
+.confirm-button.is-danger:hover {
+  background: var(--danger-hover);
+}

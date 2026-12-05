@@ -1,0 +1,13 @@
+# 可选：crates.io 访问不稳定时，把本文件复制为同目录的 config.toml 使用镜像。
+# The mirror serves identical crate archives, so Cargo.lock checksums still match.
+[source.crates-io]
+replace-with = "rsproxy-sparse"
+
+[source.rsproxy-sparse]
+registry = "sparse+https://rsproxy.cn/index/"
+
+[registries.rsproxy]
+index = "sparse+https://rsproxy.cn/index/"
+
+[net]
+retry = 5

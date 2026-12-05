@@ -1,0 +1,384 @@
+/*
+ * Theme tokens and metrics for the three ClipSoon themes.
+ * Values come from docs/tauri/ui-spec.md §1 (metrics) and §3 (colors).
+ * The active platform/theme are set on <html> as data attributes.
+ */
+
+:root {
+  /* Typography and geometry.
+   *
+   * Sizes are CSS px, not pt: the WebView maps 1 pt to 4/3 px, so the old
+   * `13pt` tokens rendered ~33% larger than the Qt build's 13 px logical
+   * text. The scale below is tuned against native macOS utility panels
+   * (13 px body, 11 px meta) and is shared by both platforms. */
+  --font-root: 13px;
+  --font-search: 15px;
+  --font-content: 13px;
+  --font-empty: 12px;
+  --font-muted: 11px;
+  --font-thumb-letter: 12px;
+  --font-popup: 12px;
+  --font-settings-title: 14px;
+  --font-settings-section: 13px;
+  --font-settings-control: 13px;
+  --font-settings-label: 12px;
+  --font-settings-help: 11px;
+  --checkbox-size: 12px;
+  --settings-control-height: 30px;
+  --settings-label-width: 104px;
+  --settings-form-gap: 12px;
+  --checkbox-row-height: 24px;
+  --row-height: 38px;
+  --thumb-size: 26px;
+  --list-min-width: 410px;
+  --search-icon: 22px;
+  --chip-pad-y: 4px;
+  --chip-pad-x: 10px;
+  --preview-pad: 12px;
+  --popup-item-height: 28px;
+  --panel-min-width: 720px;
+  --panel-min-height: 500px;
+  --panel-initial-width: 900px;
+  --panel-initial-height: 610px;
+  --panel-max-width: 920px;
+  --panel-max-height: 630px;
+  --panel-width-ratio: 0.68;
+  --panel-height-ratio: 0.66;
+  --settings-window-width: 580px;
+  --search-row-height: 34px;
+  --radius-panel: 18px;
+  --radius-settings: 16px;
+  --radius-section: 12px;
+  --radius-control: 10px;
+  --radius-chip: 8px;
+  --radius-row: 8px;
+  --radius-menu: 10px;
+  --radius-menu-item: 6px;
+  --radius-popup: 6px;
+  --font-family: system-ui, -apple-system, "SF Pro Text", "PingFang SC", "Segoe UI",
+    "Microsoft YaHei UI", sans-serif;
+}
+
+:root[data-platform="windows"] {
+  /* Same type scale; only compact geometry and window sizes differ. */
+  --settings-label-width: 100px;
+  --list-min-width: 350px;
+  --chip-pad-x: 9px;
+  --preview-pad: 9px;
+  --popup-item-height: 26px;
+  --panel-min-width: 620px;
+  --panel-min-height: 420px;
+  --panel-initial-width: 780px;
+  --panel-initial-height: 520px;
+  --panel-max-width: 840px;
+  --panel-max-height: 560px;
+  --panel-width-ratio: 0.6;
+  --panel-height-ratio: 0.58;
+  --settings-window-width: 520px;
+  --search-row-height: 30px;
+}
+
+/* ---------------------------------------------------------------- colors */
+
+/* 磨砂（默认）：固定浅色应用内材质，不跟随系统明暗。 */
+:root,
+:root[data-theme="frosted"] {
+  --window: #eef4ff;
+  --card: rgba(247, 251, 255, 0.973);
+  --panel: rgba(225, 236, 253, 0.957);
+  --control: rgba(255, 255, 255, 0.933);
+  --text: #142039;
+  --muted: #53637a;
+  --border: rgba(58, 87, 134, 0.282);
+  --accent: #2c63d9;
+  --accent-focus: #3d78ee;
+  --hover: #dce9fc;
+  --thumbnail: #d6e4fa;
+  --popup: #eaf2fa;
+  --menu: #f7faff;
+  --menu-hover: #dce9fc;
+  --menu-separator: #c8d7ef;
+
+  --section-divider: rgba(35, 65, 98, 0.149);
+  --active-foreground: #0a192f;
+  --accent-foreground: #ffffff;
+  --settings-border: rgba(35, 65, 98, 0.149);
+  --overlay: rgba(232, 244, 255, 0.212);
+  --overlay-hover: rgba(255, 255, 255, 0.322);
+  --overlay-border: rgba(255, 255, 255, 0.408);
+  --active-chip: rgba(68, 130, 237, 0.745);
+  --scroll-handle: rgba(43, 74, 112, 0.58);
+  --scroll-handle-hover: rgba(37, 91, 161, 0.722);
+  --danger: #c13749;
+  --danger-hover: #ab2d3d;
+  --danger-text: #ffffff;
+  --menu-disabled: #757c8d;
+  --row-selected: rgba(77, 143, 233, 0.604);
+  --row-hover: rgba(120, 178, 236, 0.165);
+
+  /* Frosted material layers (see ui-spec §3.4). */
+  --frosted-base: #eff7fc;
+  --top-tint: rgba(111, 169, 246, 0.212);
+  --lower-tint: rgba(208, 225, 238, 0.094);
+  --warm-tint: rgba(121, 220, 207, 0.094);
+  --top-field-alpha: 34;
+  --lower-field-alpha: 22;
+  --top-gloss: rgba(255, 255, 255, 0.494);
+  --bottom-shade: rgba(41, 66, 94, 0.055);
+  --overlay-veil: rgba(216, 219, 223, 0.902);
+  --overlay-glow: rgba(15, 23, 36, 0.063);
+  --is-frosted: 1;
+}
+
+:root[data-theme="light"] {
+  --window: #f7f8fc;
+  --card: rgba(248, 249, 253, 0.98);
+  --panel: #f0f2f8;
+  --control: #e9ecf4;
+  --text: #171a24;
+  --muted: #62697a;
+  --border: rgba(45, 53, 76, 0.125);
+  --accent: #5264e8;
+  --accent-focus: #6677f5;
+  --hover: #e3e8f4;
+  --thumbnail: #e7ebf5;
+  --popup: #eef2f8;
+  --menu: #f8f9fd;
+  --menu-hover: #e0e6f3;
+  --menu-separator: #d5dae5;
+
+  --section-divider: rgba(35, 65, 98, 0.149);
+  --active-foreground: #ffffff;
+  --accent-foreground: #ffffff;
+  --settings-border: rgba(45, 53, 76, 0.125);
+  --overlay: #e9ecf4;
+  --overlay-hover: #e9ecf4;
+  --overlay-border: rgba(45, 53, 76, 0.125);
+  --active-chip: #5264e8;
+  --scroll-handle: rgba(52, 65, 86, 0.518);
+  --scroll-handle-hover: rgba(47, 94, 172, 0.675);
+  --danger: #c13749;
+  --danger-hover: #ab2d3d;
+  --danger-text: #ffffff;
+  --menu-disabled: #757c8d;
+  --row-selected: rgba(82, 100, 232, 0.16);
+  --row-hover: rgba(82, 100, 232, 0.08);
+
+  --frosted-base: #f7f8fc;
+  --top-tint: transparent;
+  --lower-tint: transparent;
+  --warm-tint: transparent;
+  --top-field-alpha: 0;
+  --lower-field-alpha: 0;
+  --top-gloss: transparent;
+  --bottom-shade: transparent;
+  --overlay-veil: rgba(216, 219, 223, 0.902);
+  --overlay-glow: rgba(15, 23, 36, 0.063);
+  --is-frosted: 0;
+}
+
+:root[data-theme="dark"] {
+  --window: #1c1f27;
+  --card: rgba(29, 32, 40, 0.973);
+  --panel: #252934;
+  --control: #303541;
+  --text: #f2f4f8;
+  --muted: #b1b7c6;
+  --border: rgba(255, 255, 255, 0.11);
+  --accent: #5264e8;
+  --accent-focus: #7180f5;
+  --hover: #3a4050;
+  --thumbnail: #343a48;
+  --popup: #292d39;
+  --menu: #2a2f3b;
+  --menu-hover: #444b5c;
+  --menu-separator: #454c5c;
+
+  --section-divider: rgba(224, 238, 255, 0.18);
+  --active-foreground: #ffffff;
+  --accent-foreground: #ffffff;
+  --settings-border: rgba(255, 255, 255, 0.11);
+  --overlay: #303541;
+  --overlay-hover: #303541;
+  --overlay-border: rgba(255, 255, 255, 0.11);
+  --active-chip: #5264e8;
+  --scroll-handle: rgba(224, 232, 244, 0.518);
+  --scroll-handle-hover: rgba(239, 246, 255, 0.69);
+  --danger: #c13749;
+  --danger-hover: #ab2d3d;
+  --danger-text: #ffffff;
+  --menu-disabled: #9299a9;
+  --row-selected: rgba(82, 100, 232, 0.26);
+  --row-hover: rgba(255, 255, 255, 0.06);
+
+  --frosted-base: #131d2b;
+  --top-tint: transparent;
+  --lower-tint: transparent;
+  --warm-tint: transparent;
+  --top-field-alpha: 0;
+  --lower-field-alpha: 0;
+  --top-gloss: transparent;
+  --bottom-shade: transparent;
+  --overlay-veil: rgba(15, 23, 36, 0.918);
+  --overlay-glow: rgba(15, 23, 36, 0.055);
+  --is-frosted: 0;
+}
+
+/* ------------------------------------------------------------- base rules */
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: transparent;
+  overflow: hidden;
+  font-family: var(--font-family);
+  font-size: var(--font-root);
+  color: var(--text);
+  -webkit-font-smoothing: antialiased;
+  cursor: default;
+  user-select: none;
+}
+
+body {
+  /* Frameless windows: the root shell paints the rounded card. */
+  border-radius: var(--radius-panel);
+}
+
+button {
+  font-family: inherit;
+  font-size: inherit;
+  color: inherit;
+  border: none;
+  background: none;
+  padding: 0;
+  cursor: default;
+}
+
+input {
+  font-family: inherit;
+  border: none;
+  background: none;
+  color: var(--text);
+  outline: none;
+}
+
+::selection {
+  background: var(--row-selected);
+}
+
+/* Frosted material shell shared by every window (ui-spec §3.4). */
+.frosted-shell {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  border-radius: inherit;
+  overflow: hidden;
+  background-color: var(--frosted-base);
+  background-image:
+    radial-gradient(
+      68% 64% at 15% 10%,
+      rgba(255, 255, 255, calc(var(--top-field-alpha) / 255)) 0%,
+      rgba(255, 255, 255, 0) 70%
+    ),
+    radial-gradient(
+      58% 58% at 92% 88%,
+      rgba(139, 188, 230, calc(var(--lower-field-alpha) / 255)) 0%,
+      rgba(139, 188, 230, 0) 72%
+    ),
+    linear-gradient(
+      135deg,
+      var(--top-tint) 0%,
+      var(--warm-tint) 44%,
+      var(--lower-tint) 100%
+    );
+}
+
+.frosted-shell::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  border-radius: inherit;
+  background-image:
+    linear-gradient(
+      to bottom,
+      var(--top-gloss) 0%,
+      rgba(255, 255, 255, 0.07) 46%,
+      rgba(255, 255, 255, 0) 100%
+    ),
+    linear-gradient(
+      to top,
+      var(--bottom-shade) 0%,
+      rgba(41, 66, 94, 0) 32%
+    );
+  background-size: 100% 48%, 100% 32%;
+  background-position: top, bottom;
+  background-repeat: no-repeat;
+}
+
+:root[data-theme="light"] .frosted-shell,
+:root[data-theme="dark"] .frosted-shell {
+  background-color: var(--window);
+  background-image: none;
+}
+
+:root[data-theme="light"] .frosted-shell::after,
+:root[data-theme="dark"] .frosted-shell::after {
+  background-image: none;
+}
+
+/* Generic scrollbar matching ui-spec §3.6. */
+.styled-scroll {
+  overflow-y: auto;
+  overflow-x: hidden;
+  scrollbar-width: thin;
+}
+
+.styled-scroll::-webkit-scrollbar {
+  width: 12px;
+  height: 0;
+}
+
+.styled-scroll::-webkit-scrollbar-track {
+  background: transparent;
+  border: none;
+  margin: 8px 1px 8px 3px;
+}
+
+.styled-scroll::-webkit-scrollbar-thumb {
+  background: var(--scroll-handle);
+  border: 2px solid transparent;
+  background-clip: padding-box;
+  border-radius: 4px;
+  min-height: 30px;
+}
+
+.styled-scroll::-webkit-scrollbar-thumb:hover {
+  background: var(--scroll-handle-hover);
+  background-clip: padding-box;
+}
+
+.styled-scroll::-webkit-scrollbar-button {
+  height: 0;
+  width: 0;
+  display: none;
+}
+
+.divider-h {
+  height: 1px;
+  background: var(--section-divider);
+  flex: none;
+}
+
+.divider-v {
+  width: 1px;
+  background: var(--section-divider);
+  flex: none;
+}

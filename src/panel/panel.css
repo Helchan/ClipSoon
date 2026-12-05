@@ -1,0 +1,536 @@
+/*
+ * Main panel layout and components.
+ * Metrics come from src/styles/theme.css (ui-spec §1); every color uses the
+ * semantic tokens defined there (ui-spec §3).
+ */
+
+.panel-window {
+  width: 100%;
+  height: 100%;
+  padding: 1px; /* §2.1: 1px gap reveals the card border */
+  border-radius: var(--radius-panel);
+  background: transparent;
+  overflow: hidden;
+}
+
+.panel-card {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-panel);
+  overflow: hidden;
+}
+
+.panel-body {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 3px;
+  padding: 10px 12px 8px; /* §2.3 VBox margins (12,10,12,8) */
+}
+
+/* --------------------------------------------------------------- search row */
+
+.search-row {
+  flex: none;
+  height: var(--search-row-height);
+  margin-left: 4px;
+  padding: 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-icon {
+  flex: none;
+  width: var(--search-icon);
+  height: var(--search-icon);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--accent);
+  cursor: default;
+}
+
+.search-input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  font-size: var(--font-search);
+  font-weight: 400;
+  color: var(--text);
+  background: transparent;
+  border: none;
+  outline: none;
+}
+
+.search-input::placeholder {
+  color: var(--muted);
+}
+
+.search-input::selection {
+  background: var(--accent);
+  color: var(--accent-foreground);
+}
+
+.search-input::-webkit-search-cancel-button {
+  cursor: default;
+}
+
+:root[data-theme="dark"] .search-input::-webkit-search-cancel-button {
+  filter: invert(1) brightness(1.5);
+}
+
+/* ---------------------------------------------------------------- filter row */
+
+.filters-row {
+  flex: none;
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  margin-left: 4px;
+  padding-right: 2px;
+}
+
+.filter-chip {
+  font-size: var(--font-content);
+  font-weight: 500;
+  line-height: 1.1;
+  color: var(--muted);
+  padding: var(--chip-pad-y) var(--chip-pad-x);
+  border: 1px solid transparent;
+  border-radius: var(--radius-chip);
+  background: transparent;
+  transition: background-color 80ms linear;
+}
+
+.filter-chip:hover {
+  background: var(--overlay-hover);
+}
+
+.filter-chip.is-active {
+  color: var(--active-foreground);
+  background: var(--active-chip);
+  border-color: var(--overlay-border);
+}
+
+.filter-count {
+  margin-left: auto;
+  font-size: var(--font-muted);
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+/* --------------------------------------------------------------- content row */
+
+.content-row {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  gap: 4px;
+}
+
+.clip-list {
+  flex: 3 1 0;
+  min-width: 0;
+  height: 100%;
+  position: relative;
+}
+
+.detail-pane {
+  flex: 2 1 0;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 10px;
+}
+
+/* --------------------------------------------------------------------- rows */
+
+.clip-row {
+  height: var(--row-height);
+  padding: 1px 5px 1px 4px; /* §4.1: inset 4/1/5/1 */
+}
+
+.clip-row-inner {
+  height: 100%;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 0 10px 0 8px;
+  border-radius: var(--radius-row);
+}
+
+.clip-row:hover .clip-row-inner {
+  background: var(--row-hover);
+}
+
+.clip-row.is-selected .clip-row-inner {
+  background: var(--row-selected);
+}
+
+/* Non-frosted themes use the solid accent fill from §4.1. */
+:root[data-theme="light"] .clip-row.is-selected .clip-row-inner,
+:root[data-theme="dark"] .clip-row.is-selected .clip-row-inner {
+  background: var(--accent);
+}
+
+.clip-thumb {
+  flex: none;
+  width: var(--thumb-size);
+  height: var(--thumb-size);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: var(--radius-row);
+  background: var(--thumbnail);
+  /* Image content deliberately has square corners (§4.2). */
+  overflow: visible;
+}
+
+.clip-row.is-selected .clip-thumb {
+  background: rgba(255, 255, 255, 0.125);
+}
+
+.clip-thumb-image {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 0;
+}
+
+.clip-thumb-letter {
+  font-size: var(--font-thumb-letter);
+  font-weight: 650;
+  line-height: 1;
+  color: var(--accent);
+}
+
+.clip-row.is-selected .clip-thumb-letter {
+  color: var(--active-foreground);
+}
+
+.clip-row-title {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  font-size: var(--font-content);
+  font-weight: 500;
+  color: var(--text);
+}
+
+.clip-star {
+  flex: none;
+  width: 16px;
+  height: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--text);
+}
+
+.clip-row.is-selected .clip-row-title,
+.clip-row.is-selected .clip-star {
+  color: var(--active-foreground);
+}
+
+/* ------------------------------------------------------------------ preview */
+
+.preview-stack {
+  flex: 1;
+  min-height: 0;
+  min-width: 0;
+  display: flex;
+}
+
+.preview-empty {
+  flex: 1;
+}
+
+.text-preview {
+  flex: 1;
+  min-height: 0;
+  padding: var(--preview-pad);
+  font-size: var(--font-content);
+  line-height: 1.5;
+  color: var(--text);
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+  cursor: text;
+}
+
+.preview-placeholder {
+  color: var(--muted);
+  font-size: var(--font-content);
+}
+
+.image-preview {
+  position: relative;
+  flex: 1;
+  min-width: 0;
+  min-height: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 10px;
+  color: var(--muted);
+  font-size: var(--font-content);
+}
+
+.image-preview.is-ready {
+  cursor: pointer;
+}
+
+.image-preview img {
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  user-select: none;
+}
+
+.image-preview > .preview-placeholder {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.files-preview {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 5px;
+  padding: var(--preview-pad);
+  font-size: var(--font-content);
+}
+
+.file-row {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  min-width: 0;
+}
+
+.file-row > svg {
+  flex: none;
+  margin-top: 1px;
+  color: var(--muted);
+}
+
+.file-text {
+  min-width: 0;
+}
+
+.file-name {
+  color: var(--text);
+  overflow-wrap: anywhere;
+}
+
+.file-dir {
+  font-size: var(--font-muted);
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+
+.multi-preview {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  min-height: 0;
+}
+
+.multi-count {
+  font-size: var(--font-content);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.multi-detail {
+  font-size: var(--font-muted);
+  color: var(--muted);
+}
+
+/* --------------------------------------------------------------- information */
+
+.info-divider {
+  flex: none;
+  height: 1px;
+  margin: 3px 8px 1px;
+  background: var(--section-divider);
+}
+
+.information {
+  flex: none;
+  max-height: 42%;
+  padding: 0 8px 2px;
+}
+
+.info-title {
+  padding-top: 4px;
+  margin-bottom: 6px;
+  font-size: var(--font-content);
+  font-weight: 650;
+  color: var(--text);
+}
+
+.info-grid {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 18px;
+  row-gap: 8px;
+  align-items: start;
+}
+
+.info-label {
+  font-size: var(--font-content);
+  font-weight: 500;
+  color: var(--muted);
+  white-space: nowrap;
+}
+
+.info-value {
+  font-size: var(--font-content);
+  font-weight: 500;
+  color: var(--muted);
+  text-align: right;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+
+/* --------------------------------------------------------------- empty state */
+
+.empty-state {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 4px;
+  padding: 12px 24px;
+  text-align: center;
+}
+
+.empty-title {
+  font-size: var(--font-content);
+  font-weight: 600;
+  color: var(--text);
+}
+
+.empty-message {
+  max-width: 380px;
+  font-size: var(--font-empty);
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.empty-clear {
+  margin-top: 2px;
+  padding: 4px 6px;
+  border-radius: 7px;
+  font-size: var(--font-muted);
+  color: var(--accent-focus);
+}
+
+.empty-clear:hover {
+  background: var(--overlay-hover);
+}
+
+/* -------------------------------------------------------------------- footer */
+
+.panel-footer {
+  flex: none;
+  min-height: 15px;
+  padding: 0 2px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: var(--font-muted);
+  line-height: 15px;
+  color: var(--muted);
+}
+
+.panel-status {
+  flex: 0 1 auto;
+  min-width: 0;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+}
+
+.panel-status.is-success {
+  color: var(--accent);
+}
+
+.panel-status.is-error {
+  color: var(--danger);
+}
+
+.panel-paused {
+  flex: none;
+  padding: 0 5px;
+  border-radius: 5px;
+  background: var(--overlay);
+  color: var(--muted);
+}
+
+.panel-hints {
+  flex: none;
+  margin-left: auto;
+  white-space: nowrap;
+}
+
+/* Image placeholder: a muted frame glyph instead of a letter. */
+.clip-thumb-glyph {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--muted);
+}
+
+.clip-row.is-selected .clip-thumb-glyph {
+  color: var(--active-foreground);
+}
+
+/* Settings veil: the panel blurs and stops accepting input while the settings
+   window is open (ui-spec §9.6). */
+.settings-veil {
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  background: var(--overlay-veil);
+  backdrop-filter: blur(10px) saturate(0.92);
+  -webkit-backdrop-filter: blur(10px) saturate(0.92);
+  pointer-events: auto;
+  z-index: 40;
+}
+
+/* Single text-file preview: read-only, slightly monospaced, 220-char excerpt. */
+.text-preview-body {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  user-select: text;
+  cursor: text;
+}
+
+.text-preview-body.is-file {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: calc(var(--font-content) * 0.94);
+  color: var(--text);
+  opacity: 0.94;
+}

@@ -1,0 +1,44 @@
+{
+  "name": "clipsoon",
+  "version": "2.0.0",
+  "private": true,
+  "type": "module",
+  "description": "A fast, private, Spotlight-style clipboard history for macOS and Windows",
+  "engines": {
+    "node": ">=22.0.0",
+    "npm": ">=10.9.0"
+  },
+  "scripts": {
+    "dev": "tauri dev",
+    "dev:ui": "vite --host 127.0.0.1 --port 1430 --strictPort",
+    "build:ui": "tsc --noEmit && vite build",
+    "build": "node scripts/release.mjs",
+    "tauri": "tauri",
+    "typecheck": "tsc --noEmit",
+    "test": "npm run test:rust",
+    "verify": "npm run typecheck && npm run check:rust && npm run test:rust",
+    "check:rust": "cargo check --manifest-path src-tauri/Cargo.toml --all-targets",
+    "lint:rust": "cargo clippy --manifest-path src-tauri/Cargo.toml --all-targets -- -D warnings",
+    "format:check": "cargo fmt --manifest-path src-tauri/Cargo.toml --all -- --check",
+    "test:rust": "cargo test --manifest-path src-tauri/Cargo.toml",
+    "build:app": "node scripts/release.mjs --app",
+    "build:dev": "node scripts/release.mjs --dev",
+    "build:raw": "npm run build:ui && tauri build",
+    "icons": "node scripts/build-icons.mjs"
+  },
+  "dependencies": {
+    "@tauri-apps/api": "2.13.0",
+    "react": "18.3.1",
+    "react-dom": "18.3.1"
+  },
+  "devDependencies": {
+    "@tauri-apps/cli": "2.13.0",
+    "@types/react": "18.3.31",
+    "@types/react-dom": "18.3.7",
+    "@vitejs/plugin-react": "4.3.4",
+    "sharp": "^0.35.6",
+    "typescript": "5.9.3",
+    "vite": "5.4.21"
+  },
+  "packageManager": "npm@10.9.2"
+}
